@@ -1,0 +1,23 @@
+{
+  "name": "pi-essence-browser",
+  "version": "0.1.0",
+  "description": "A Pi extension for Essence web search, browser retrieval, and crawling.",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "essence",
+    "web-search",
+    "browser"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/essence-browser.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
