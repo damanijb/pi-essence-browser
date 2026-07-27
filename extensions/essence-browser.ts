@@ -173,7 +173,7 @@ export default function (pi: ExtensionAPI) {
       const config = await loadConfig();
       const result = await request(config, "/api/v1/scrape", {
         url: params.url,
-        formats: ["markdown", "links", "metadata"],
+        formats: ["markdown"],
         engine: params.engine ?? "auto",
         onlyMainContent: params.only_main_content ?? true,
       }, signal);
