@@ -14,7 +14,7 @@ Restart Pi or run `/reload` after installation.
 
 The extension stores its configuration in `~/.pi/agent/essence.json` and defaults to:
 
-- Remote: `http://samaritan:8081`
+- Remote: `http://remote-server:8080`
 - Local: `http://localhost:8080`
 - Active endpoint: remote
 
@@ -43,7 +43,7 @@ Tool output is capped at Pi's standard 50 KB / 2,000-line limit.
 Set these before launching Pi to override the first-run defaults:
 
 ```bash
-export ESSENCE_REMOTE_URL=http://samaritan:8081
+export ESSENCE_REMOTE_URL=http://remote-server:8080
 export ESSENCE_LOCAL_URL=http://localhost:8080
 export ESSENCE_MODE=remote # or local
 ```
